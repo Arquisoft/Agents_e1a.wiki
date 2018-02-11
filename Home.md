@@ -4,4 +4,5 @@ Esta es la wiki del proyecto Agents_e1a aqui explicaremos cuestiones necesarias 
 ## Índice:
 * [Instalación de Maven en Windows](https://github.com/Arquisoft/Agents_e1a/wiki/Instalar-Maven-en-Windows)
 * [Importando el proyecto en Eclipse](https://github.com/Arquisoft/Agents_e1a/wiki/C%C3%B3mo-importar-el-proyecto-en-Eclipse)
+* [Probando los test con Maven] (https://github.com/Arquisoft/Agents_e1a/wiki/C%C3%B3mo-probar-los-tests-con-Maven)
 
