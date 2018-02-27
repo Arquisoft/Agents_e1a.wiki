@@ -6,5 +6,5 @@ Esta es la wiki del proyecto Agents_e1a aqui explicaremos cuestiones necesarias 
 * [Importando el proyecto en Eclipse](https://github.com/Arquisoft/Agents_e1a/wiki/C%C3%B3mo-importar-el-proyecto-en-Eclipse)
 * [Probando los test con Maven](https://github.com/Arquisoft/Agents_e1a/wiki/C%C3%B3mo-probar-los-tests-con-Maven)
 * [Servicio Web](https://github.com/Arquisoft/Agents_e1a/wiki/Servicio-Web)
-* [Documentación Versión 2018.ES.001](https://unioviedo-my.sharepoint.com/:w:/g/personal/uo252315_uniovi_es/ET1ZIG61WSNDmgmc_-gCnUMBrOo9bApMzoQBZcUJsK-unw?e=cyQ4It)
+* [Documentación](https://github.com/Arquisoft/Agents_e1a/wiki/Documentaci%C3%B3n)
 
