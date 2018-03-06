@@ -1,1 +1,2 @@
 * [Documentación Versión 2018.ES.001](https://unioviedo-my.sharepoint.com/:w:/g/personal/uo252315_uniovi_es/ET1ZIG61WSNDmgmc_-gCnUMBrOo9bApMzoQBZcUJsK-unw?e=cyQ4It)
+* [Documentación Versión 2018.ES.002](https://unioviedo-my.sharepoint.com/:w:/r/personal/uo252367_uniovi_es/_layouts/15/WopiFrame.aspx?sourcedoc=%7B30AAFC22-3ED8-4B9F-9547-C0771E94CA5E%7D&file=Documentacion%20version2.2017.ES.docx&action=default&DefaultItemOpen=1)
